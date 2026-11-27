@@ -1,0 +1,29 @@
+﻿Joueur,Génération,Rôle,Sosie,Génération_sosie,Ressemblance,Mutuel,Point_commun,Plus_gros_écart
+David Villa,2010,ATT,Mikel Oyarzabal,2026,71.2,True,cartons/90,temps de jeu
+Fernando Torres,2010,ATT,Lamine Yamal,2026,41.3,True,cartons/90,temps de jeu
+Pedro,2010,ATT,Lamine Yamal,2026,38.5,False,buts/90,temps de jeu
+Jesús Navas,2010,ATT,Ferran Torres,2026,19.8,False,temps de jeu,cartons/90
+Joan Capdevila,2010,DEF,Pau Cubarsí,2026,85.6,True,temps de jeu,cartons/90
+Gerard Piqué,2010,DEF,Aymeric Laporte,2026,83.0,True,buts/90,impact collectif
+Sergio Ramos,2010,DEF,Pau Cubarsí,2026,82.7,False,buts/90,cartons/90
+Carles Puyol,2010,DEF,Pau Cubarsí,2026,52.8,False,passes D/90,buts/90
+Iker Casillas,2010,GK,Unai Simón,2026,19.5,True,temps de jeu,clean sheets
+Sergio Busquets,2010,MID,Pedri,2026,50.7,True,buts/90,temps de jeu
+Xabi Alonso,2010,MID,Pedri,2026,42.1,False,buts/90,impact collectif
+Xavi,2010,MID,Álex Baena,2026,41.7,True,impact collectif,temps de jeu
+Andrés Iniesta,2010,MID,Álex Baena,2026,39.4,False,cartons/90,passes D/90
+Mikel Oyarzabal,2026,ATT,David Villa,2010,71.2,True,cartons/90,temps de jeu
+Lamine Yamal,2026,ATT,Fernando Torres,2010,41.3,True,cartons/90,temps de jeu
+Ferran Torres,2026,ATT,Pedro,2010,21.2,False,temps de jeu,cartons/90
+Pau Cubarsí,2026,DEF,Joan Capdevila,2010,85.6,True,temps de jeu,cartons/90
+Aymeric Laporte,2026,DEF,Gerard Piqué,2010,83.0,True,buts/90,impact collectif
+Marc Cucurella,2026,DEF,Gerard Piqué,2010,65.0,False,temps de jeu,passes D/90
+Pedro Porro,2026,DEF,Carles Puyol,2010,18.9,False,passes D/90,cartons/90
+Marcos Llorente,2026,DEF,Gerard Piqué,2010,10.8,False,buts/90,temps de jeu
+Unai Simón,2026,GK,Iker Casillas,2010,19.5,True,temps de jeu,clean sheets
+Pedri,2026,MID,Sergio Busquets,2010,50.7,True,buts/90,temps de jeu
+Álex Baena,2026,MID,Xavi,2010,41.7,True,impact collectif,temps de jeu
+Rodri,2026,MID,Sergio Busquets,2010,39.9,False,buts/90,cartons/90
+Dani Olmo,2026,MID,Xavi,2010,34.3,False,buts/90,cartons/90
+Fabián Ruiz Peña,2026,MID,Andrés Iniesta,2010,24.8,False,passes D/90,cartons/90
+Mikel Merino,2026,MID,Andrés Iniesta,2010,15.3,False,passes D/90,temps de jeu
