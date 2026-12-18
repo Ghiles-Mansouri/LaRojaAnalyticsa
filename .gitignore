@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets et configuration locale (Streamlit inclus)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Journaux
+*.log
+
+# NE PAS ignorer : Data/ et notebooks/*.csv
+# L'application lit Data/joueurs_scores.csv, Data/sosies.csv
+# et notebooks/espagne_historique_propre.csv au démarrage.
